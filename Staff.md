@@ -20,15 +20,6 @@ Compensation:
 
 
 
-Updating membership info on i200.cn
-Collecting Membership Fees
-Collecting membership fee
-Sending reminders
-
-
-
-
-
 ## Event Manager
 The Event Manager is the main person responsible workshops and events
 
