@@ -1,1 +1,1 @@
-<a rel="license" href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" height =10 src="http://i.creativecommons.org/l/by/4.0/80x15.png" /></a> Licensed under a Creative Commons Attribution 4.0 License.
+<a rel="license" href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" height=10 src="http://i.creativecommons.org/l/by/4.0/80x15.png" /></a> Licensed under a Creative Commons Attribution 4.0 License.
