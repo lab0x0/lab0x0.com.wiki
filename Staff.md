@@ -19,6 +19,8 @@ Compensation:
 - Others details depends on experience and skills, can be discussed
 
 
+***
+
 
 ## Event Manager
 The Event Manager is the main person responsible workshops and events
