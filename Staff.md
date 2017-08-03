@@ -47,7 +47,7 @@ Compensation:
 
 ## Sponsorship Manager
 
-The Space Manager is the main person responsible for keeping the space running on a day-to-day basis.
+The Sponsorship Manager is the main person responsible for sponsorship and cooperation with other companies.
 
 Responsibilities:
 - Finding sponsors
