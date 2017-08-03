@@ -39,3 +39,20 @@ Compensation:
 - Two workshops in the space for personal projects
 - 100% of payments from events for first 2 months and 50% after it
 - Others details depends on experience and skills, can be discussed
+
+
+***
+
+
+
+## Sponsorship Manager
+
+The Space Manager is the main person responsible for keeping the space running on a day-to-day basis.
+
+Responsibilities:
+- Finding sponsors
+- Cooperation with other companies
+
+Compensation:
+- Free membership
+- Others details depends on experience and skills, can be discussed
