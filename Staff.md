@@ -1,7 +1,5 @@
 ## Space Manager
 
-The Space Manager is the main person responsible for keeping the space running on a day-to-day basis.
-
 Responsibilities:
 - Backup Event Manager
 - Managing membership list
@@ -23,7 +21,6 @@ Compensation:
 
 
 ## Event Manager
-The Event Manager is the main person responsible workshops and events
 
 Responsibilities:
 - Workshop and event organization
@@ -44,10 +41,23 @@ Compensation:
 ***
 
 
+## WeChat Community Manager
+
+- Keep discussions in the group
+- Introduce community members each other
+- Post information about projects made by community members
+— Encourage people come to weekly meetups
+— Encourage be a speaker on weekly meetups
+
+Compensation:
+- Free membership
+- Others details depends on experience and skills, can be discussed
+
+
+***
+
 
 ## Sponsorship Manager
-
-The Sponsorship Manager is the main person responsible for sponsorship and cooperation with other companies.
 
 Responsibilities:
 - Finding sponsors
