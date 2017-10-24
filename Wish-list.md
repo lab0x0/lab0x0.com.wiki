@@ -1,18 +1,10 @@
-- Projector or a big TV
+- Projector
 - Old PCs or laptops, especially is retro ones
-- Computer display
+- Computer displays
 - Raw materials for laser cutter and filament for 3D printer
-- Arduino, Raspberry Pi hoards
+- Arduino, Raspberry Pi boards
 - Adjustable soldering stations
-- SMD soldering station
-- Soldering microscope
-- Power supply
-- Multimeters
-- Glue Guns
-- Heat Guns
 - Ultrasonic Cleaner
 - UV light curing area
-- Big whiteboard
-- Laser printer
 - Wire strippers
 - Hand tools
